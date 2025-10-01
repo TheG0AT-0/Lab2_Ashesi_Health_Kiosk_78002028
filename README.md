@@ -1,1 +1,1 @@
-# Lab2_Ashesi_Health_Kiosk_78002028
+# Ivan Addo 78002028 Lab 2
